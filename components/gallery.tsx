@@ -1,13 +1,12 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, useState, type KeyboardEvent } from "react";
-import type { Content } from "../content/types";
+import { useId, useRef, useState, type KeyboardEvent } from "react";
+import type { Gallery as G } from "../content/types";
 import { Close, Expand } from "./icons";
 
-type G = Content["projects"]["featured"]["gallery"];
-
 export function Gallery({ g }: { g: G }) {
+  const id = useId();
   const [i, setI] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -37,9 +36,9 @@ export function Gallery({ g }: { g: G }) {
             }}
             type="button"
             role="tab"
-            id={`gal-tab-${k}`}
+            id={`${id}tab-${k}`}
             aria-selected={k === i}
-            aria-controls="gal-panel"
+            aria-controls={`${id}panel`}
             tabIndex={k === i ? 0 : -1}
             className="gal-tab"
             onClick={() => setI(k)}
@@ -49,7 +48,7 @@ export function Gallery({ g }: { g: G }) {
         ))}
       </div>
 
-      <div className="gal-frame" id="gal-panel" role="tabpanel" aria-labelledby={`gal-tab-${i}`}>
+      <div className="gal-frame" id={`${id}panel`} role="tabpanel" aria-labelledby={`${id}tab-${i}`}>
         <div className="gal-bar" aria-hidden="true">
           <i />
           <i />

@@ -20,6 +20,7 @@ export const tr: Content = {
   },
   nav: [
     { label: "Hakkımda", href: "#hakkimda" },
+    { label: "Müşteri işleri", href: "#musteri-isleri" },
     { label: "Projeler", href: "#projeler" },
     { label: "Deneyim", href: "#deneyim" },
     { label: "Yetkinlikler", href: "#yetkinlikler" },
@@ -114,6 +115,95 @@ export const tr: Content = {
         text: "React Native (Expo) ile mobil uygulamalar, Node.js ve Express ile sunucu tarafı, MySQL ve MSSQL ile veritabanları.",
       },
     ],
+  },
+  work: {
+    id: "musteri-isleri",
+    label: "Müşteri işleri",
+    title: "Gerçek bir müşteri, yayında bir site.",
+    text: "Okul ve ekip projelerimden ayrı olarak, müşteri için geliştirip canlıya aldığım işler.",
+    items: [
+      {
+        id: "ileilgilisozler",
+        badge: "Yayında",
+        date: "Aralık 2026",
+        title: "ileilgilisozler.com",
+        subtitle: "Yeniden yapılandırma, özel yönetim paneli ve SEO kurulumu",
+        lead: "Tek sayfalık statik bir HTML sitesini, veritabanı gerektirmeyen hızlı ve ölçeklenebilir bir içerik platformuna dönüştürdüm.",
+        tech: "PHP · SEO · Google Search Console · Yandex Webmaster · Google Tag Manager · Google Analytics",
+        link: { label: "Siteyi ziyaret et", href: links.sozler },
+        gallery: {
+          label: "Siteden ekranlar",
+          expand: "Büyüt",
+          close: "Kapat",
+          window: "ileilgilisozler.com",
+          items: [
+            {
+              tab: "Ana sayfa",
+              alt: "Ana sayfa: logo, canlı itiraflar şeridi, isim ve konu araması, ayrılık ve özlem kategorisindeki söz sayfaları",
+              ...images.sozlerHome,
+            },
+            {
+              tab: "Söz paylaş",
+              alt: "Söz Paylaş sayfası: isim, kategori ve söz alanları ile bot kontrolü olan gönderim formu",
+              ...images.sozlerShare,
+            },
+            {
+              tab: "Yönetim paneli",
+              alt: "Yönetim paneli: başlık, makale ve söz alanları ile biçimlendirme düğmeleri olan yeni söz sayfası formu",
+              ...images.sozlerPanel,
+            },
+            {
+              tab: "Onay ekranı",
+              alt: "Yönetim panelinin onay ekranı: bekleyen ve yayındaki itiraflar, gönderilen sözler",
+              ...images.sozlerReview,
+            },
+          ],
+        },
+        pointsLabel: "Neler yaptım",
+        points: [
+          {
+            title: "Yeni site yapısı",
+            text: "Tek sayfadan 54 sayfalık, kategori ve isme özel SEO dostu URL mimarisine geçiş.",
+          },
+          {
+            title: "Veritabanısız altyapı",
+            text: "Düz dosya tabanlı PHP altyapısı ile tam metin arama, beğeni, yorum, itiraf ve görsel oluşturma modülleri.",
+          },
+          {
+            title: "Özel yönetim paneli",
+            text: "Müşterinin ihtiyacına özel: tek sayfada 4 bölüme kadar H2 başlık, makale ve söz blokları, çıkış makalesi, biçimlendirme editörü (kalın, eğik, renk, link), ileri tarihli zamanlama ve ayrılmış kaydırmalı içerik listeleri.",
+          },
+          {
+            title: "SEO ve ölçüm",
+            text: "Sitemap ve robots ayarları; Google Search Console (DNS TXT), Yandex Webmaster ve Google Tag Manager / Analytics kurulumları.",
+          },
+          {
+            title: "Kesintisiz geçiş",
+            text: "Aynı hosting hesabındaki aktif diğer siteyi etkilemeden, yedekli ve kesintisiz canlıya alma.",
+          },
+        ],
+      },
+    ],
+    comments: {
+      title: "Yorumlar",
+      text: "Bu proje hakkında ne düşünüyorsun? Herkes yorum yazabilir.",
+      name: "Adın",
+      message: "Yorumun",
+      send: "Yorumu gönder",
+      sending: "Gönderiliyor…",
+      note: "Adın ve yorumun hemen, herkese açık olarak yayımlanır.",
+      sent: "Teşekkürler, yorumun yayında.",
+      empty: "Henüz yorum yok. İlk yorumu sen yaz.",
+      loading: "Yorumlar yükleniyor…",
+      more: "Tüm yorumları göster",
+      errors: {
+        empty: "Adını ve yorumunu yaz.",
+        link: "Yorumlara bağlantı eklenemiyor. Bağlantıyı silip tekrar dene.",
+        send: "Yorum gönderilemedi. Biraz sonra tekrar dene.",
+        wait: "Yeni bir yorum göndermeden önce biraz bekle.",
+        load: "Yorumlar şu an yüklenemiyor.",
+      },
+    },
   },
   projects: {
     id: "projeler",

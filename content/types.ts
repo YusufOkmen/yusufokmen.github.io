@@ -16,6 +16,8 @@ export type Shot = {
   bg: string;
 };
 
+export type Gallery = { label: string; expand: string; close: string; window: string; items: Shot[] };
+
 export type Media =
   | { kind: "image"; src: string; alt: string; width: number; height: number }
   | { kind: "histoscope"; alt: string; ask: string }
@@ -87,6 +89,40 @@ export type Content = {
     stats: { value: number; decimals?: number; suffix?: string; label: string }[];
     focus: { icon: FocusIconName; title: string; text: string }[];
   };
+  work: {
+    id: string;
+    label: string;
+    title: string;
+    text: string;
+    items: {
+      // Also the name of the comment list in Firestore; do not change it once comments exist
+      id: string;
+      badge: string;
+      date: string;
+      title: string;
+      subtitle: string;
+      lead: string;
+      tech: string;
+      link: Link;
+      gallery: Gallery;
+      pointsLabel: string;
+      points: { title: string; text: string }[];
+    }[];
+    comments: {
+      title: string;
+      text: string;
+      name: string;
+      message: string;
+      send: string;
+      sending: string;
+      note: string;
+      sent: string;
+      empty: string;
+      loading: string;
+      more: string;
+      errors: { empty: string; link: string; send: string; wait: string; load: string };
+    };
+  };
   projects: {
     id: string;
     label: string;
@@ -103,7 +139,7 @@ export type Content = {
       date: string;
       title: string;
       lead: string;
-      gallery: { label: string; expand: string; close: string; window: string; items: Shot[] };
+      gallery: Gallery;
       steps: { icon: StepIconName; title: string; text: string }[];
       stats: { label: string; value: string }[];
       tech: string;

@@ -20,6 +20,7 @@ export const en: Content = {
   },
   nav: [
     { label: "About", href: "#about" },
+    { label: "Client work", href: "#client-work" },
     { label: "Projects", href: "#projects" },
     { label: "Experience", href: "#experience" },
     { label: "Skills", href: "#skills" },
@@ -114,6 +115,95 @@ export const en: Content = {
         text: "Mobile apps with React Native (Expo), back ends with Node.js and Express, databases with MySQL and MSSQL.",
       },
     ],
+  },
+  work: {
+    id: "client-work",
+    label: "Client work",
+    title: "A real client, a live site.",
+    text: "Work built for a client and running live, separate from my school and team projects.",
+    items: [
+      {
+        id: "ileilgilisozler",
+        badge: "Live",
+        date: "December 2026",
+        title: "ileilgilisozler.com",
+        subtitle: "Restructuring, a custom admin panel and SEO setup",
+        lead: "I turned a single-page static HTML site into a fast, scalable content platform for Turkish quotes and sayings that needs no database.",
+        tech: "PHP · SEO · Google Search Console · Yandex Webmaster · Google Tag Manager · Google Analytics",
+        link: { label: "Visit the site", href: links.sozler },
+        gallery: {
+          label: "Screens from the site",
+          expand: "Enlarge",
+          close: "Close",
+          window: "ileilgilisozler.com",
+          items: [
+            {
+              tab: "Home",
+              alt: "Home page with the logo, a live confessions ticker, search by name or topic, and quote pages in the separation and longing category",
+              ...images.sozlerHome,
+            },
+            {
+              tab: "Share a quote",
+              alt: "Share a quote page with a form for name, category and quote, and a bot check",
+              ...images.sozlerShare,
+            },
+            {
+              tab: "Admin panel",
+              alt: "Admin panel with the new quote page form: heading, article and quote fields with formatting buttons",
+              ...images.sozlerPanel,
+            },
+            {
+              tab: "Approvals",
+              alt: "Approval screen of the admin panel with pending and published confessions and submitted quotes",
+              ...images.sozlerReview,
+            },
+          ],
+        },
+        pointsLabel: "What I did",
+        points: [
+          {
+            title: "New site structure",
+            text: "Moved from a single page to a 54-page, SEO-friendly URL structure with category and name-specific pages.",
+          },
+          {
+            title: "No-database back end",
+            text: "Flat-file PHP back end with full-text search, likes, comments, confessions and an image maker.",
+          },
+          {
+            title: "Custom admin panel",
+            text: "Built around the client's needs: up to 4 sections per page with H2 heading, article and quote blocks, a closing article, a formatting editor (bold, italic, colour, link), scheduled publishing and separate scrollable content lists.",
+          },
+          {
+            title: "SEO and analytics",
+            text: "Sitemap and robots settings; Google Search Console (DNS TXT), Yandex Webmaster and Google Tag Manager / Analytics setup.",
+          },
+          {
+            title: "Launch without downtime",
+            text: "Went live with backups and no downtime, without affecting another active site on the same hosting account.",
+          },
+        ],
+      },
+    ],
+    comments: {
+      title: "Comments",
+      text: "What do you think of this project? Anyone can leave a comment.",
+      name: "Your name",
+      message: "Your comment",
+      send: "Post comment",
+      sending: "Posting…",
+      note: "Your name and comment are published immediately and visible to everyone.",
+      sent: "Thank you, your comment is live.",
+      empty: "No comments yet. Be the first to write one.",
+      loading: "Loading comments…",
+      more: "Show all comments",
+      errors: {
+        empty: "Enter your name and a comment.",
+        link: "Comments can't include links. Remove the link and try again.",
+        send: "Your comment couldn't be posted. Try again in a moment.",
+        wait: "Please wait a moment before posting another comment.",
+        load: "Comments can't be loaded right now.",
+      },
+    },
   },
   projects: {
     id: "projects",

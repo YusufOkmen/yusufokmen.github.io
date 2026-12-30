@@ -30,7 +30,7 @@ export function Hero({ c }: { c: Content }) {
             <p className="lead">{c.hero.lead}</p>
             <p className="sub">{c.hero.text}</p>
             <div className="cta">
-              <a className="btn btn-primary" href={`#${c.projects.id}`}>
+              <a className="btn btn-primary" href={`#${c.work.id}`}>
                 {c.hero.primary}
                 <ArrowRight />
               </a>

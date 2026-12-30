@@ -49,11 +49,16 @@ export const images = {
   operations: { src: "/projects/ecommerce-operations.webp", width: 1352, height: 724, bg: "#f7f7f7" },
   audit: { src: "/projects/ecommerce-audit.webp", width: 1312, height: 750, bg: "#f7f7f7" },
   model: { src: "/projects/ecommerce-model.webp", width: 1104, height: 417, bg: "#333333" },
+  sozlerHome: { src: "/projects/sozler-home.webp", width: 1896, height: 968, bg: "#fdf4fb" },
+  sozlerShare: { src: "/projects/sozler-share.webp", width: 1896, height: 968, bg: "#fdf4fb" },
+  sozlerPanel: { src: "/projects/sozler-panel.webp", width: 1896, height: 968, bg: "#faf5ff" },
+  sozlerReview: { src: "/projects/sozler-review.webp", width: 1896, height: 968, bg: "#faf5ff" },
   dodo: { src: "/projects/dodo.webp", width: 1440, height: 900 },
   circulife: { src: "/projects/circulife.webp", width: 1600, height: 901 },
 };
 
 export const links = {
+  sozler: "https://ileilgilisozler.com",
   ecommerce: "https://github.com/YusufOkmen/E-Commerce_Data_Analytics",
   dodo: "https://github.com/YbskCode/Do-Do",
   circulife: "https://github.com/YusufOkmen/EUCop31_2026",

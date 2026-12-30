@@ -4,6 +4,7 @@ import { Nav } from "./nav";
 import { Hero } from "./hero";
 import { Marquee } from "./marquee";
 import { About } from "./about";
+import { Work } from "./work";
 import { Projects } from "./projects";
 import { Experience } from "./experience";
 import { Skills } from "./skills";
@@ -28,6 +29,7 @@ export function Portfolio({ c }: { c: Content }) {
         <Hero c={c} />
         <Marquee m={c.marquee} />
         <About a={c.about} locale={c.locale} />
+        <Work w={c.work} locale={c.locale} />
         <Projects p={c.projects} />
         <Experience e={c.experience} />
         <Skills s={c.skills} />
