@@ -188,6 +188,15 @@ export const en: Content = {
             text: "Plumber / Organization local business schema with Rank Math; DNS verification and sitemap submission in Google Search Console.",
           },
         ],
+        review: {
+          label: "Client review",
+          quote:
+            "He completed a professional website in a short time. He asked me again and again what I wanted and what I didn't like. Thank you very much, and I wish you success.",
+          name: "Umut",
+          date: "31 December 2026",
+          isoDate: "2026-12-31",
+          note: "Translated from Turkish",
+        },
       },
       {
         id: "ileilgilisozler",

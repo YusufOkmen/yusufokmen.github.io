@@ -189,6 +189,14 @@ export const tr: Content = {
             text: "Rank Math ile Plumber / Organization yerel işletme şeması; Google Search Console'da DNS doğrulaması ve site haritası gönderimi.",
           },
         ],
+        review: {
+          label: "Müşteri yorumu",
+          quote:
+            "Profesyonel bir Web sitesini kısa sürede tamamladı. İsteklerimi beğenmediklerimi defalarca kez sordu kendilerine çok teşekkür ederim başarılar dilerim.",
+          name: "Umut",
+          date: "31 Aralık 2026",
+          isoDate: "2026-12-31",
+        },
       },
       {
         id: "ileilgilisozler",
