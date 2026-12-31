@@ -3,9 +3,16 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { Content } from "../content/types";
 
-type Props = { nav: Content["nav"]; ui: Content["ui"]; email: string };
+type Props = {
+  nav: Content["nav"];
+  ui: Content["ui"];
+  email: string;
+  // On pages other than the home page: the home page's address and the menu item to mark
+  home?: string;
+  current?: string;
+};
 
-export function Nav({ nav, ui, email }: Props) {
+export function Nav({ nav, ui, email, home = "", current: fixed }: Props) {
   const [active, setActive] = useState("");
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -25,6 +32,7 @@ export function Nav({ nav, ui, email }: Props) {
         const el = document.getElementById(id);
         if (el && el.getBoundingClientRect().top <= line) current = id;
       }
+      if (fixed) return;
       const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
       setActive(atEnd ? ids[ids.length - 1] : current);
     };
@@ -39,7 +47,7 @@ export function Nav({ nav, ui, email }: Props) {
       window.removeEventListener("resize", onScroll);
       cancelAnimationFrame(raf);
     };
-  }, [nav]);
+  }, [nav, fixed]);
 
   // Mobile menu: lock scrolling, move focus in, close with Escape.
   useEffect(() => {
@@ -68,14 +76,14 @@ export function Nav({ nav, ui, email }: Props) {
     <>
       <header className="nav" data-scrolled={scrolled || open || undefined}>
         <div className="wrap nav-in">
-          <a className="brand" href="#top" aria-label={ui.home} onClick={() => setOpen(false)}>
+          <a className="brand" href={home || "#top"} aria-label={home ? ui.homePage : ui.home} onClick={() => setOpen(false)}>
             yusuf<span>_</span>ökmen
           </a>
           <nav className="nav-main" aria-label={ui.navLabel}>
             <ul className="nav-links">
               {nav.map((n) => (
                 <li key={n.href}>
-                  <a href={n.href} aria-current={active === n.href.slice(1) ? "true" : undefined}>
+                  <a href={home + n.href} aria-current={(fixed ?? active) === n.href.slice(1) ? "true" : undefined}>
                     {n.label}
                   </a>
                 </li>
@@ -106,7 +114,7 @@ export function Nav({ nav, ui, email }: Props) {
           <ul className="menu-links">
             {nav.map((n, i) => (
               <li key={n.href}>
-                <a href={n.href} style={{ "--i": i } as CSSProperties} onClick={() => setOpen(false)}>
+                <a href={home + n.href} style={{ "--i": i } as CSSProperties} onClick={() => setOpen(false)}>
                   {n.label}
                 </a>
               </li>

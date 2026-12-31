@@ -23,6 +23,7 @@ Open http://localhost:3000. Needs Node.js 20.9 or newer.
 | Colours, fonts, spacing and animations | `components/styles.css` |
 | Each section | `components/*.tsx` (hero, about, projects, experience, skills, contact) |
 | Images | `public/projects/` |
+| Client projects | `work.items` in `content/tr.ts` and `content/en.ts`, newest first. The home page shows the first two; `/musteri-isleri/` and `/en/client-work/` show all |
 | CV (public copies, no phone number) | `public/Yusuf_Okmen_CV.pdf` (Turkish), `public/Yusuf_Okmen_CV_EN.pdf` (English) |
 | Link preview images | `app/(tr)/opengraph-image.png`, `app/(en)/en/opengraph-image.png` |
 

@@ -16,6 +16,7 @@ export const en: Content = {
     menu: "Menu",
     close: "Close",
     home: "Yusuf Ökmen, back to top",
+    homePage: "Yusuf Ökmen, back to the home page",
     other: { label: "TR", full: "Türkçe sürüm", href: "/", lang: "tr" },
   },
   nav: [
@@ -118,10 +119,76 @@ export const en: Content = {
   },
   work: {
     id: "client-work",
+    path: "/en/client-work/",
     label: "Client work",
-    title: "A real client, a live site.",
-    text: "Work built for a client and running live, separate from my school and team projects.",
+    title: "Real clients, live sites.",
+    text: "Work I built for clients and took live, separate from my school and team projects.",
+    more: "View project",
+    all: "All client work",
+    back: "Home",
+    jump: "Projects",
+    meta: {
+      title: "Client work | Yusuf Ökmen",
+      description: "Websites Yusuf Ökmen built for clients and took live: F&U Yapı ve Tesisat and ileilgilisozler.com.",
+    },
     items: [
+      {
+        id: "fu-tesisat",
+        badge: "Live",
+        date: "December 2026",
+        title: "F&U Yapı ve Tesisat",
+        subtitle: "A custom WordPress theme from scratch, a no-code settings panel and local SEO",
+        lead: "I built a one-page site for a plumbing and renovation company in İzmit, Türkiye. It opens quickly on phones and sends visitors straight to a phone call or WhatsApp.",
+        tech: "WordPress (custom theme) · PHP · HTML5 · CSS3 · JavaScript · Customizer API · Rank Math SEO · Google Search Console",
+        link: { label: "Visit the site", href: links.fu },
+        gallery: {
+          label: "Screens from the site",
+          expand: "Enlarge",
+          close: "Close",
+          window: "izmitfutesisat.com",
+          items: [
+            {
+              tab: "Home",
+              alt: "Home page with a headline about reliable plumbing and renovation in İzmit, phone and WhatsApp buttons, and a photo of a renovated bathroom",
+              ...images.fuHome,
+            },
+            {
+              tab: "Mobile",
+              alt: "Three phone screens of the site, with a fixed bar at the bottom for calling or writing on WhatsApp",
+              ...images.fuMobile,
+            },
+            {
+              tab: "Services",
+              alt: "Services section with cards such as plumbing, natural gas and bathroom renovation, each with a WhatsApp link",
+              ...images.fuServices,
+            },
+            {
+              tab: "Past work",
+              alt: "Photo gallery of the company's bathroom renovation and plumbing jobs",
+              ...images.fuWork,
+            },
+          ],
+        },
+        pointsLabel: "What I did",
+        points: [
+          {
+            title: "Lightweight custom theme",
+            text: "Clean PHP, CSS and JavaScript that follow WordPress standards, instead of heavy page builders such as Elementor or Spectra. No third-party template to load, so pages open fast.",
+          },
+          {
+            title: "No-code settings panel",
+            text: "With a settings panel I built on the WordPress Customizer API, the company can update phone numbers, texts, services and the photo gallery without seeing any code.",
+          },
+          {
+            title: "Designed for mobile calls",
+            text: "Most urgent plumbing searches come from phones, so a bar with Call Now and WhatsApp buttons stays at the bottom of the screen, and each section is one tap away.",
+          },
+          {
+            title: "Local SEO and Google setup",
+            text: "Plumber / Organization local business schema with Rank Math; DNS verification and sitemap submission in Google Search Console.",
+          },
+        ],
+      },
       {
         id: "ileilgilisozler",
         badge: "Live",

@@ -48,6 +48,7 @@ export type Content = {
     menu: string;
     close: string;
     home: string;
+    homePage: string;
     other: { label: string; full: string; href: string; lang: string };
   };
   nav: Link[];
@@ -89,11 +90,19 @@ export type Content = {
     stats: { value: number; decimals?: number; suffix?: string; label: string }[];
     focus: { icon: FocusIconName; title: string; text: string }[];
   };
+  // Client projects, newest first. The home page shows the first two as cards;
+  // the full stories are on their own page at `path`.
   work: {
     id: string;
+    path: string;
     label: string;
     title: string;
     text: string;
+    more: string;
+    all: string;
+    back: string;
+    jump: string;
+    meta: { title: string; description: string };
     items: {
       id: string;
       badge: string;

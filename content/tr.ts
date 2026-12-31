@@ -16,6 +16,7 @@ export const tr: Content = {
     menu: "Menü",
     close: "Kapat",
     home: "Yusuf Ökmen, sayfanın başına dön",
+    homePage: "Yusuf Ökmen, ana sayfaya dön",
     other: { label: "EN", full: "English version", href: "/en/", lang: "en" },
   },
   nav: [
@@ -118,10 +119,77 @@ export const tr: Content = {
   },
   work: {
     id: "musteri-isleri",
+    path: "/musteri-isleri/",
     label: "Müşteri işleri",
-    title: "Gerçek bir müşteri, yayında bir site.",
-    text: "Okul ve ekip projelerimden ayrı olarak, müşteri için geliştirip canlıya aldığım işler.",
+    title: "Gerçek müşteriler, yayındaki siteler.",
+    text: "Okul ve ekip projelerimden ayrı olarak, müşteriler için geliştirip canlıya aldığım işler.",
+    more: "Projeyi incele",
+    all: "Tüm müşteri işleri",
+    back: "Ana sayfa",
+    jump: "Projeler",
+    meta: {
+      title: "Müşteri işleri | Yusuf Ökmen",
+      description:
+        "Yusuf Ökmen'in müşteriler için geliştirip canlıya aldığı web siteleri: F&U Yapı ve Tesisat ve ileilgilisozler.com.",
+    },
     items: [
+      {
+        id: "fu-tesisat",
+        badge: "Yayında",
+        date: "Aralık 2026",
+        title: "F&U Yapı ve Tesisat",
+        subtitle: "Sıfırdan özel WordPress teması, kodsuz yönetim paneli ve yerel SEO",
+        lead: "İzmit'te su tesisatı, doğalgaz, kombi-petek bakımı ve anahtar teslim banyo tadilatı yapan firma için, ziyaretçiyi doğrudan telefona ya da WhatsApp'a yönlendiren, mobilde hızlı açılan tek sayfalık bir site geliştirdim.",
+        tech: "WordPress (özel tema) · PHP · HTML5 · CSS3 · JavaScript · Customizer API · Rank Math SEO · Google Search Console",
+        link: { label: "Siteyi ziyaret et", href: links.fu },
+        gallery: {
+          label: "Siteden ekranlar",
+          expand: "Büyüt",
+          close: "Kapat",
+          window: "izmitfutesisat.com",
+          items: [
+            {
+              tab: "Ana sayfa",
+              alt: "Ana sayfa: \"İzmit'te Güvenilir Tesisat ve Tadilat Hizmeti\" başlığı, telefon ve WhatsApp düğmeleri, yenilenmiş bir banyo fotoğrafı",
+              ...images.fuHome,
+            },
+            {
+              tab: "Mobil",
+              alt: "Sitenin telefondaki üç ekranı; altta sabit Hemen Ara ve WhatsApp çubuğu",
+              ...images.fuMobile,
+            },
+            {
+              tab: "Hizmetler",
+              alt: "Hizmetler bölümü: su tesisatı, doğalgaz ve banyo yenileme gibi hizmet kartları, her birinde WhatsApp bağlantısı",
+              ...images.fuServices,
+            },
+            {
+              tab: "Çalışmalar",
+              alt: "Çalışmalarımız bölümü: banyo yenileme ve tesisat işlerinden fotoğraf galerisi",
+              ...images.fuWork,
+            },
+          ],
+        },
+        pointsLabel: "Neler yaptım",
+        points: [
+          {
+            title: "Sıfırdan hafif özel tema",
+            text: "Elementor ya da Spectra gibi ağır sayfa oluşturucular yerine, WordPress standartlarına uygun temiz PHP, CSS ve JavaScript. Harici şablon yükü yok, açılış hızlı.",
+          },
+          {
+            title: "Kodsuz yönetim paneli",
+            text: "WordPress Customizer API ile hazırladığım F&U Site Ayarları panelinden firma yetkilileri telefon numaralarını, metinleri, hizmetleri ve iş galerisini kod görmeden güncelleyebiliyor.",
+          },
+          {
+            title: "Mobil dönüşüm odaklı arayüz",
+            text: "Acil tesisat aramalarının çoğu mobilden geldiği için ekranın altında sabit Hemen Ara ve WhatsApp çubuğu ve tek tıkla bölüm geçişleri var.",
+          },
+          {
+            title: "Yerel SEO ve Google kurulumu",
+            text: "Rank Math ile Plumber / Organization yerel işletme şeması; Google Search Console'da DNS doğrulaması ve site haritası gönderimi.",
+          },
+        ],
+      },
       {
         id: "ileilgilisozler",
         badge: "Yayında",

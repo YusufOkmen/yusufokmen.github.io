@@ -5,6 +5,13 @@ import { GeistSans } from "geist/font/sans";
 import "./styles.css";
 import type { Content } from "../content/types";
 import { site } from "../content/site";
+import { en } from "../content/en";
+import { tr } from "../content/tr";
+
+export const paths = {
+  home: { tr: "/", en: "/en/" },
+  work: { tr: tr.work.path, en: en.work.path },
+};
 
 export const viewport: Viewport = { themeColor: "#07080a", colorScheme: "dark" };
 
@@ -25,22 +32,23 @@ const monoExtra = localFont({
   display: "swap",
 });
 
-export function metadataFor(c: Content): Metadata {
-  const path = c.lang === "tr" ? "/" : "/en/";
+export function metadataFor(c: Content, page: keyof typeof paths = "home"): Metadata {
+  const path = paths[page][c.lang];
+  const meta = page === "work" ? c.work.meta : c.meta;
   return {
     metadataBase: new URL(site.url),
-    title: c.meta.title,
-    description: c.meta.description,
-    alternates: { canonical: path, languages: { tr: "/", en: "/en/", "x-default": "/" } },
+    title: meta.title,
+    description: meta.description,
+    alternates: { canonical: path, languages: { ...paths[page], "x-default": paths[page].tr } },
     openGraph: {
       type: "website",
       url: path,
       siteName: site.name,
-      title: c.meta.title,
-      description: c.meta.description,
+      title: meta.title,
+      description: meta.description,
       locale: c.lang === "tr" ? "tr_TR" : "en_US",
     },
-    twitter: { card: "summary_large_image", title: c.meta.title, description: c.meta.description },
+    twitter: { card: "summary_large_image", title: meta.title, description: meta.description },
   };
 }
 
