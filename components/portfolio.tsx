@@ -29,7 +29,7 @@ export function Portfolio({ c }: { c: Content }) {
         <Hero c={c} />
         <Marquee m={c.marquee} />
         <About a={c.about} locale={c.locale} />
-        <Work w={c.work} locale={c.locale} />
+        <Work w={c.work} />
         <Projects p={c.projects} />
         <Experience e={c.experience} />
         <Skills s={c.skills} />

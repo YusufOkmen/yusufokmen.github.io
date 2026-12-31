@@ -1,9 +1,8 @@
 import type { Content } from "../content/types";
-import { Comments } from "./comments";
 import { Gallery } from "./gallery";
 import { ArrowUpRight } from "./icons";
 
-export function Work({ w, locale }: { w: Content["work"]; locale: string }) {
+export function Work({ w }: { w: Content["work"] }) {
   return (
     <section id={w.id} className="section" aria-labelledby="work-title">
       <div className="wrap">
@@ -47,7 +46,20 @@ export function Work({ w, locale }: { w: Content["work"]; locale: string }) {
               </dl>
             </div>
 
-            <Comments k={w.comments} thread={p.id} locale={locale} />
+            {p.review && (
+              <figure className="w-review">
+                <h4>{p.review.label}</h4>
+                <div>
+                  <blockquote>{p.review.quote}</blockquote>
+                  <figcaption>
+                    <b>{p.review.name}</b>
+                    <span>{p.title}</span>
+                    <time dateTime={p.review.isoDate}>{p.review.date}</time>
+                    {p.review.note && <span>{p.review.note}</span>}
+                  </figcaption>
+                </div>
+              </figure>
+            )}
           </article>
         ))}
       </div>

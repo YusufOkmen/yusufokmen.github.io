@@ -95,7 +95,6 @@ export type Content = {
     title: string;
     text: string;
     items: {
-      // Also the name of the comment list in Firestore; do not change it once comments exist
       id: string;
       badge: string;
       date: string;
@@ -107,21 +106,9 @@ export type Content = {
       gallery: Gallery;
       pointsLabel: string;
       points: { title: string; text: string }[];
+      // The client's own words; note says when the text is a translation
+      review?: { label: string; quote: string; name: string; date: string; isoDate: string; note?: string };
     }[];
-    comments: {
-      title: string;
-      text: string;
-      name: string;
-      message: string;
-      send: string;
-      sending: string;
-      note: string;
-      sent: string;
-      empty: string;
-      loading: string;
-      more: string;
-      errors: { empty: string; link: string; send: string; wait: string; load: string };
-    };
   };
   projects: {
     id: string;

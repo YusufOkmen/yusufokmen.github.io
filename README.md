@@ -57,14 +57,3 @@ The site lives at https://yusufokmen.github.io and is published by GitHub Pages.
 - In **Settings > Pages**, the source must be **GitHub Actions**.
 
 To use your own domain later, change `url` in `content/site.ts` and add the domain in **Settings > Pages**.
-
-## Comments
-
-Visitors' comments on client projects are stored in Cloud Firestore (free Spark plan).
-
-1. Create a project at https://console.firebase.google.com and add a Firestore database in production mode.
-2. Paste `firestore.rules` into Firestore Database > Rules and publish it.
-3. Put the project ID in `commentsProject` in `content/site.ts`. The comment section appears once it is set.
-
-To remove a comment, delete it in the Firebase console under `projects > ileilgilisozler > comments`.
-To open comments for a new client project, add its `id` to the list in `firestore.rules` and publish the rules again.
