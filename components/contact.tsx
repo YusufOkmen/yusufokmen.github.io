@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Content } from "../content/types";
 import { site } from "../content/site";
-import { ArrowUpRight, Check, Copy, Download, FileText, GitHub, LinkedIn, Mail } from "./icons";
+import { ArrowUpRight, Check, Copy, Download, FileText, GitHub, LinkedIn, Mail, Phone } from "./icons";
 
 const ICONS = { GitHub: <GitHub size={20} />, LinkedIn: <LinkedIn size={20} /> };
 
@@ -71,6 +71,18 @@ export function Contact({ k, cv, lang, email, locale }: Props) {
           </p>
 
           <ul className="c-links">
+            <li>
+              <a className="c-link" href={`tel:${site.phone}`}>
+                <span className="c-link-ico" aria-hidden="true">
+                  <Phone size={20} />
+                </span>
+                <span className="c-link-text">
+                  <small>{k.phone.label}</small>
+                  {k.phone.number}
+                </span>
+                <ArrowUpRight size={18} />
+              </a>
+            </li>
             {k.links.map((l) => (
               <li key={l.href}>
                 <a className="c-link" href={l.href}>
@@ -85,7 +97,7 @@ export function Contact({ k, cv, lang, email, locale }: Props) {
                 </a>
               </li>
             ))}
-            <li className="c-cv">
+            <li>
               <a className="c-link c-down" href={site.cv[lang]} download data-cv aria-haspopup="dialog" aria-label={cv.full}>
                 <span className="c-link-ico" aria-hidden="true">
                   <FileText size={20} />

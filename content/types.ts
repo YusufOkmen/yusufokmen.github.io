@@ -167,6 +167,7 @@ export type Content = {
     copied: string;
     send: string;
     time: string;
+    phone: { label: string; number: string };
     links: { label: "GitHub" | "LinkedIn"; handle: string; href: string }[];
   };
   footer: { built: string; top: string };

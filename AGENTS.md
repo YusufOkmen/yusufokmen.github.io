@@ -4,7 +4,7 @@
 - All text lives in `content/`. Never add a fact, number, date, skill or result that the owner has not confirmed.
 - Numbers shown on the site come from the owner's real project output. Do not round them differently or invent new ones.
 - Update `content/tr.ts` and `content/en.ts` together.
-- Do not publish the owner's phone number or commit secrets.
+- The owner's phone number is shown only in the contact section, at his request. Do not add it anywhere else (the public CVs leave it out). Never commit secrets.
 
 ## Design
 - Dark theme only. Use the colour variables at the top of `components/styles.css`; the only accent is green (`--accent`, `--accent-2`).

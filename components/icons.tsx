@@ -97,6 +97,11 @@ export const FileCode = (p: P) => (
     <path d="M14 3v5h5M10 12.5l-2 2 2 2M14 12.5l2 2-2 2" />
   </Svg>
 );
+export const Phone = (p: P) => (
+  <Svg {...p}>
+    <path d="M6.5 3.5h2.6l1.6 4.2-2 1.5a12 12 0 0 0 6.1 6.1l1.5-2 4.2 1.6v2.6a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.2a2.5 2.5 0 0 1 2.5-2.7z" />
+  </Svg>
+);
 export const Mail = (p: P) => (
   <Svg {...p}>
     <rect x="3" y="5" width="18" height="14" rx="2.5" />

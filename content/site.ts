@@ -1,6 +1,7 @@
 export const site = {
   name: "Yusuf Ökmen",
   email: "yusufokkmen@gmail.com",
+  phone: "+905393263963",
   github: "https://github.com/YusufOkmen",
   linkedin: "https://www.linkedin.com/in/yusuf-okmen/",
   // Public copies of the CV, without the phone number. Replace these files in public/ to update them.

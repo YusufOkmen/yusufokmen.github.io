@@ -495,6 +495,7 @@ export const tr: Content = {
     copied: "E-posta adresi kopyalandı.",
     send: "E-posta gönder",
     time: "Trabzon'da saat şu an {t}",
+    phone: { label: "Telefon", number: "0539 326 39 63" },
     links: [
       { label: "GitHub", handle: "@YusufOkmen", href: site.github },
       { label: "LinkedIn", handle: "in/yusuf-okmen", href: site.linkedin },

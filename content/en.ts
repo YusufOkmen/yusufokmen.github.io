@@ -496,6 +496,7 @@ export const en: Content = {
     copied: "Email address copied.",
     send: "Send an email",
     time: "It's {t} in Trabzon right now",
+    phone: { label: "Phone", number: "+90 539 326 39 63" },
     links: [
       { label: "GitHub", handle: "@YusufOkmen", href: site.github },
       { label: "LinkedIn", handle: "in/yusuf-okmen", href: site.linkedin },
