@@ -121,17 +121,81 @@ export const en: Content = {
     id: "client-work",
     path: "/en/client-work/",
     label: "Client work",
-    title: "Real clients, live sites.",
-    text: "Work I built for clients and took live, separate from my school and team projects.",
+    title: "Real clients, real projects.",
+    text: "Work I built and completed for clients, separate from my school and team projects.",
     more: "View project",
     all: "All client work",
     back: "Home",
     jump: "Projects",
     meta: {
       title: "Client work | Yusuf Ökmen",
-      description: "Websites Yusuf Ökmen built for clients and took live: F&U Yapı ve Tesisat and ileilgilisozler.com.",
+      description: "Work Yusuf Ökmen built for clients: a custom WordPress news theme, F&U Yapı ve Tesisat and ileilgilisozler.com.",
     },
     items: [
+      {
+        id: "haber-temasi",
+        badge: "Completed",
+        date: "January 2027",
+        title: "Haber",
+        subtitle: "A custom WordPress news theme built from scratch",
+        lead: "I built a modular news theme for a client, focused on speed and SEO, with no heavy page builders or third-party libraries. “Haber” is Turkish for “news”.",
+        tech: "WordPress (custom theme) · PHP 8.2+ · Vanilla JS · Modern CSS · WP_Widget · REST API · Rank Math SEO",
+        linkNote: "This is a theme, so there is no live site yet. The screens show test content.",
+        gallery: {
+          label: "Screens from the theme",
+          expand: "Enlarge",
+          close: "Close",
+          window: "Haber theme",
+          items: [
+            {
+              tab: "Home",
+              alt: "Home page with a breaking news bar, a numbered headline slider and featured stories, filled with test content",
+              ...images.haberHome,
+            },
+            {
+              tab: "Article list",
+              alt: "Cards of the latest articles beside a numbered list of popular articles and the authors, filled with test content",
+              ...images.haberList,
+            },
+            {
+              tab: "Article",
+              alt: "Article page with a category label, headline, author, publish date, reading time and a large photo, filled with test content",
+              ...images.haberPost,
+            },
+          ],
+        },
+        pointsLabel: "What I did",
+        points: [
+          {
+            title: "Lightweight, no dependencies",
+            text: "No page builder and no third-party libraries. The theme is written from scratch in PHP 8.2+, vanilla JS and modern CSS.",
+          },
+          {
+            title: "Drag-and-drop home page",
+            text: "Custom WP_Widget blocks let the client arrange the home page from the admin panel by dragging and dropping.",
+          },
+          {
+            title: "Infinite scroll",
+            text: "New content loads through the REST API without a page refresh, and the URL in the address bar updates as you scroll.",
+          },
+          {
+            title: "Category colours and dark mode",
+            text: "Each category can have its own colour, and the text colour adapts to it so it stays readable. Dark mode is included.",
+          },
+          {
+            title: "SEO and backups",
+            text: "Works with Rank Math SEO. The theme can be backed up to .json and .wie files without a plugin.",
+          },
+        ],
+        review: {
+          label: "Client review",
+          quote: "It was a pleasure working with you. Here's to doing more business together.",
+          name: "Onur",
+          date: "1 January 2027",
+          isoDate: "2027-01-01",
+          note: "Translated from Turkish",
+        },
+      },
       {
         id: "fu-tesisat",
         badge: "Live",

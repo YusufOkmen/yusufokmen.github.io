@@ -462,6 +462,7 @@ main:focus { outline: none; }
 
 /* ---------- Client work ---------- */
 .badge-live { display: inline-flex; align-items: center; gap: 8px; }
+.pcard .w-media { aspect-ratio: 1.95; }
 .w-media img { object-position: top; }
 .w-all { margin-top: 24px; }
 .w-page { padding-top: calc(var(--nav-h) + clamp(32px, 6vw, 72px)); }
@@ -475,6 +476,8 @@ main:focus { outline: none; }
 .featured .w-title { margin: 18px 0 8px; font-size: clamp(26px, 3vw, 38px); letter-spacing: -0.03em; overflow-wrap: anywhere; }
 .w-sub { margin-bottom: 16px; font-size: 18px; font-weight: 550; line-height: 1.4; }
 .w-title ~ .f-tech { margin: 20px 0 8px; }
+
+.w-note { margin-top: 14px; font-size: 15px; line-height: 1.5; color: var(--muted); }
 .w-points { grid-column: 1 / -1; }
 .w-points dl > div {
   display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr); gap: 4px clamp(28px, 4vw, 48px);

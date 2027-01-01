@@ -111,7 +111,9 @@ export type Content = {
       subtitle: string;
       lead: string;
       tech: string;
-      link: Link;
+      // Projects with a link count as live; the others show linkNote instead
+      link?: Link;
+      linkNote?: string;
       gallery: Gallery;
       pointsLabel: string;
       points: { title: string; text: string }[];

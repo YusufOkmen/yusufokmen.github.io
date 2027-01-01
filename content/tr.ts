@@ -121,8 +121,8 @@ export const tr: Content = {
     id: "musteri-isleri",
     path: "/musteri-isleri/",
     label: "Müşteri işleri",
-    title: "Gerçek müşteriler, yayındaki siteler.",
-    text: "Okul ve ekip projelerimden ayrı olarak, müşteriler için geliştirip canlıya aldığım işler.",
+    title: "Gerçek müşteriler, gerçek projeler.",
+    text: "Okul ve ekip projelerimden ayrı olarak, müşteriler için geliştirip tamamladığım işler.",
     more: "Projeyi incele",
     all: "Tüm müşteri işleri",
     back: "Ana sayfa",
@@ -130,9 +130,72 @@ export const tr: Content = {
     meta: {
       title: "Müşteri işleri | Yusuf Ökmen",
       description:
-        "Yusuf Ökmen'in müşteriler için geliştirip canlıya aldığı web siteleri: F&U Yapı ve Tesisat ve ileilgilisozler.com.",
+        "Yusuf Ökmen'in müşteriler için geliştirdiği işler: özel WordPress haber teması, F&U Yapı ve Tesisat ve ileilgilisozler.com.",
     },
     items: [
+      {
+        id: "haber-temasi",
+        badge: "Tamamlandı",
+        date: "Ocak 2027",
+        title: "Haber",
+        subtitle: "Sıfırdan özel WordPress haber teması",
+        lead: "Bir müşteri için, ağır sayfa oluşturuculara ve harici kütüphanelere bağımlı olmayan, hız ve SEO odaklı modüler bir haber teması geliştirdim.",
+        tech: "WordPress (özel tema) · PHP 8.2+ · Vanilla JS · Modern CSS · WP_Widget · REST API · Rank Math SEO",
+        linkNote: "Bu bir tema, henüz yayında bir sitesi yok. Ekranlar test içeriğiyle alındı.",
+        gallery: {
+          label: "Temadan ekranlar",
+          expand: "Büyüt",
+          close: "Kapat",
+          window: "Haber teması",
+          items: [
+            {
+              tab: "Ana sayfa",
+              alt: "Ana sayfa: son dakika şeridi, numaralı manşet alanı ve öne çıkan haberler; test içeriğiyle",
+              ...images.haberHome,
+            },
+            {
+              tab: "Yazı listesi",
+              alt: "Son yazılar kartları, yanda numaralı popüler yazılar ve yazarlar; test içeriğiyle",
+              ...images.haberList,
+            },
+            {
+              tab: "Haber sayfası",
+              alt: "Haber sayfası: kategori etiketi, başlık, yazar, yayın tarihi, okuma süresi ve büyük fotoğraf; test içeriğiyle",
+              ...images.haberPost,
+            },
+          ],
+        },
+        pointsLabel: "Neler yaptım",
+        points: [
+          {
+            title: "Bağımlılıksız, hafif yapı",
+            text: "Sayfa oluşturucu ve harici kütüphane yok. Tema PHP 8.2+, Vanilla JS ve modern CSS ile sıfırdan yazıldı.",
+          },
+          {
+            title: "Sürükle-bırak ana sayfa",
+            text: "Özel WP_Widget blokları sayesinde ana sayfa, panelden sürükleyip bırakarak düzenleniyor.",
+          },
+          {
+            title: "Sonsuz kaydırma",
+            text: "Yeni içerikler REST API ile sayfa yenilenmeden yükleniyor; kaydırdıkça adres çubuğundaki URL de güncelleniyor.",
+          },
+          {
+            title: "Kategori renkleri ve karanlık mod",
+            text: "Her kategorinin kendi rengi olabiliyor; yazı rengi, okunaklı kalması için bu renge göre ayarlanıyor. Karanlık mod da hazır.",
+          },
+          {
+            title: "SEO ve yedekleme",
+            text: "Rank Math SEO ile uyumlu. Tema, eklenti gerekmeden .json ve .wie dosyalarıyla yedeklenebiliyor.",
+          },
+        ],
+        review: {
+          label: "Müşteri yorumu",
+          quote: "Seninle çalışmak keyifliydi. Nice ticaretlere.",
+          name: "Onur",
+          date: "1 Ocak 2027",
+          isoDate: "2027-01-01",
+        },
+      },
       {
         id: "fu-tesisat",
         badge: "Yayında",

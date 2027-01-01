@@ -34,7 +34,7 @@ export function WorkCards({ w }: { w: W }) {
                 </div>
                 <div className="pcard-body">
                   <p className="pcard-meta">
-                    <span className="live" aria-hidden="true" />
+                    {p.link && <span className="live" aria-hidden="true" />}
                     {p.badge} · {p.date}
                   </p>
                   <h3>{p.title}</h3>
@@ -90,7 +90,7 @@ export function WorkPage({ c, otherPath }: { c: Content; otherPath: string }) {
             <div className="f-copy">
               <p className="f-eyebrow">
                 <span className="badge badge-live">
-                  <span className="live" aria-hidden="true" />
+                  {p.link && <span className="live" aria-hidden="true" />}
                   {p.badge}
                 </span>
                 {p.date}
@@ -99,10 +99,14 @@ export function WorkPage({ c, otherPath }: { c: Content; otherPath: string }) {
               <p className="w-sub">{p.subtitle}</p>
               <p className="f-lead">{p.lead}</p>
               <p className="f-tech">{p.tech}</p>
-              <a className="text-link" href={p.link.href}>
-                {p.link.label}
-                <ArrowUpRight size={16} />
-              </a>
+              {p.link ? (
+                <a className="text-link" href={p.link.href}>
+                  {p.link.label}
+                  <ArrowUpRight size={16} />
+                </a>
+              ) : (
+                <p className="w-note">{p.linkNote}</p>
+              )}
             </div>
 
             <Gallery g={p.gallery} />
